@@ -1,7 +1,7 @@
-Something like might be useful in application testing scenarios ...
+Something like this might be useful in application testing scenarios ...
 
 ```ruby
-equire "ezid-client"
+require "ezid-client"
 require "securerandom"
 
 module Ezid
